@@ -1,4 +1,4 @@
-Immediate experiments to run:
+# Immediate experiments to run:
 
 1. basic-level reference with artificial language (w/ Kenny Smith & Michael Franke)
 2. revised version of repeated dogs/birds where repetitions are closer together
@@ -12,7 +12,7 @@ Immediate experiments to run:
     * for direct comparison of modalities
 5. chatbox version of chairs 
 
-Various knobs we suspect:
+# Various knobs we suspect:
 
 * Modality: what medium are you using to communicate?
 * Partner design: 
