@@ -16,8 +16,9 @@
 
 * Modality: what medium are you using to communicate?
 * Partner design: 
-  - Feedback: can partner type/sketch at any time? Or just get ‘correct/incorrect’? 
+  - Feedback: can listener type/sketch anything at any time? Or does speaker just see ‘correct/incorrect’? 
   - Constancy across repetitions: Same partner, or new partners?
+  - Constancy across roles: Partners switch roles or keep same roles?
 * Stimulus design: 
   - Familiarity/Ambiguity: is target familiar or novel? initially consistent with many drawings/descriptions?
   - Complexity: how simple is target to draw/describe?
