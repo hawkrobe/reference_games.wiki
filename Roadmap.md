@@ -1,7 +1,7 @@
 # Immediate experiments to run:
 
-1. basic-level reference with artificial language (w/ Kenny Smith & Michael Franke)
-2. revised version of repeated dogs/birds where repetitions are closer together
+1. ~~basic-level reference with artificial language (w/ Kenny Smith & Michael Franke)~~
+2. ~~revised version of repeated dogs/birds where repetitions are closer together~~
     * e.g. remove "further" trials (already at ceiling)
     * pick "target set" to repeat 6 times (24 trials)
     * use other 3 sets as fillers (14 trials)
