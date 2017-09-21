@@ -8,9 +8,10 @@
     * each epoch would include all 4 items from "target set" and a couple random fillers (e.g. 6 trial gap max)
 3. viewer feedback version of repeated dogs/birds 
     * previous work has shown that interactive feedback is critical for conventions (e.g. Healey et al, 2007)
-4. chatbox version of both repeated & basic dogs/birds
+4. ~~chatbox version of basic dogs/birds~~
     * for direct comparison of modalities
-5. chatbox version of chairs 
+5. ~~chatbox version of repeated dogs/birds~~
+5. ~~chatbox version of chairs~~
 
 # Various knobs we suspect:
 
